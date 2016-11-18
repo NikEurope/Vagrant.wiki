@@ -5,10 +5,9 @@ VAGRANT https://www.vagrantup.com/
 
 Qu’est ce que Vagrant ? https://www.synbioz.com/blog/vagrant_et_la_virtualisation_pour_faciliter_le_developpement
 
+VAGRAND
 
-# VAGRAND
-
-1) Install Vagrant & VirtualBox
+# 1) Install Vagrant & VirtualBox
 
 VirtualBox  https://www.virtualbox.org/
 
@@ -17,7 +16,7 @@ Vagrant https://www.vagrantup.com/
 Vagrant permet d'accélerer la mise en place d'environnements de dev. Il permet de configurer et d'utiliser des machines virtuelles en quelques lignes de commandes.
 
 
-2) Boxes:
+# 2) Boxes:
 
 VAGRANT ScotchBox
 
@@ -47,11 +46,12 @@ vagrant resume - Pour relancer la VM
 
 
 
+
 ***
 
 
 
-# MySQL Database Access - Utilisation d'adminer pour mysql  
+# 3) MySQL Database Access - Utilisation d'adminer pour mysql  
 
 Site : https://www.adminer.org/
 
@@ -64,6 +64,7 @@ Télécharger le seul et unique fichier PHP d’Adminer. https://www.adminer.org
 
 Étape 3: C’est tout
 Rendez-vous à l’adresse www.votresite.com/adminer.php. Vous devriez être accueilli par cet écran:
+
 
 
 
