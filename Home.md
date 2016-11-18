@@ -6,9 +6,9 @@ VAGRANT https://www.vagrantup.com/
 Qu’est ce que Vagrant ? https://www.synbioz.com/blog/vagrant_et_la_virtualisation_pour_faciliter_le_developpement
 
 
-VAGRAND
+# VAGRAND
 
-Install Vagrant & VirtualBox
+1) Install Vagrant & VirtualBox
 
 VirtualBox  https://www.virtualbox.org/
 
@@ -44,6 +44,28 @@ vagrant halt - vagrant stop
 vagrant suspend - vagrant Sauvegarder et Pour mettre la VM en veille prolongée
 
 vagrant resume - Pour relancer la VM
+
+
+
+***
+
+
+
+# MySQL Database Access - Utilisation d'adminer pour mysql  
+
+Site : https://www.adminer.org/
+
+Étape 1: Télécharger Adminer
+Télécharger le seul et unique fichier PHP d’Adminer. https://www.adminer.org/
+
+
+Étape 2: Déposer le fichier par FTP
+À l’aide de Filezilla par exemple, envoyez le fichier fraîchement télécharger vers votre espace d’hébergement. Pour plus de commodité, j’aime renommer le fichier en adminer.php. C’est plus sympa et plus facile à taper que adminer-4.1.0.php.
+
+Étape 3: C’est tout
+Rendez-vous à l’adresse www.votresite.com/adminer.php. Vous devriez être accueilli par cet écran:
+
+
 
 
 
